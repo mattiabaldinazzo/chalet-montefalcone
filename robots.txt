@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mattiabaldinazzo.github.io/chalet-montefalcone/sitemap.xml
